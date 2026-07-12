@@ -1,0 +1,78 @@
+[
+  {
+    "Id": "item_rusty_sword",
+    "Name": "Rusty Sword",
+    "Rarity": "Common",
+    "Slot": "Weapon",
+    "AttackBonus": 10
+  },
+  {
+    "Id": "item_iron_sword",
+    "Name": "Iron Sword",
+    "Rarity": "Rare",
+    "Slot": "Weapon",
+    "AttackBonus": 22
+  },
+  {
+    "Id": "item_flame_blade",
+    "Name": "Flame Blade",
+    "Rarity": "Epic",
+    "Slot": "Weapon",
+    "AttackBonus": 38
+  },
+  {
+    "Id": "item_dragon_fang",
+    "Name": "Dragon Fang",
+    "Rarity": "Legendary",
+    "Slot": "Weapon",
+    "AttackBonus": 60,
+    "HpBonus": 50
+  },
+  {
+    "Id": "item_leather_armor",
+    "Name": "Leather Armor",
+    "Rarity": "Common",
+    "Slot": "Armor",
+    "DefenseBonus": 8,
+    "HpBonus": 40
+  },
+  {
+    "Id": "item_chainmail",
+    "Name": "Chainmail",
+    "Rarity": "Rare",
+    "Slot": "Armor",
+    "DefenseBonus": 18,
+    "HpBonus": 90
+  },
+  {
+    "Id": "item_plate_armor",
+    "Name": "Plate Armor",
+    "Rarity": "Epic",
+    "Slot": "Armor",
+    "DefenseBonus": 30,
+    "HpBonus": 160
+  },
+  {
+    "Id": "item_swift_boots",
+    "Name": "Swift Boots",
+    "Rarity": "Common",
+    "Slot": "Accessory",
+    "SpeedBonus": 10
+  },
+  {
+    "Id": "item_amulet_vigor",
+    "Name": "Amulet of Vigor",
+    "Rarity": "Rare",
+    "Slot": "Accessory",
+    "HpBonus": 80,
+    "SpeedBonus": 5
+  },
+  {
+    "Id": "item_ring_focus",
+    "Name": "Ring of Focus",
+    "Rarity": "Epic",
+    "Slot": "Accessory",
+    "AttackBonus": 15,
+    "SpeedBonus": 10
+  }
+]

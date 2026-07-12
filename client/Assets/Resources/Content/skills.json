@@ -1,0 +1,58 @@
+[
+  {
+    "Id": "skill_ember_fireball",
+    "Name": "Fireball",
+    "EffectType": "Damage",
+    "TargetType": "SingleEnemy",
+    "Power": 1.6
+  },
+  {
+    "Id": "skill_lyra_heal",
+    "Name": "Radiant Light",
+    "EffectType": "Heal",
+    "TargetType": "SingleAlly",
+    "Power": 1.0
+  },
+  {
+    "Id": "skill_aris_meteor",
+    "Name": "Meteor Storm",
+    "EffectType": "Damage",
+    "TargetType": "AllEnemies",
+    "Power": 0.9
+  },
+  {
+    "Id": "skill_mira_rally",
+    "Name": "Rally Cry",
+    "EffectType": "BuffAttack",
+    "TargetType": "SingleAlly",
+    "Power": 0.3
+  },
+  {
+    "Id": "skill_thorne_guard",
+    "Name": "Shield Wall",
+    "EffectType": "BuffDefense",
+    "TargetType": "Self",
+    "Power": 0.5
+  },
+  {
+    "Id": "skill_goblin_shot",
+    "Name": "Arrow Shot",
+    "EffectType": "Damage",
+    "TargetType": "SingleEnemy",
+    "Power": 1.2
+  },
+  {
+    "Id": "skill_darkbolt",
+    "Name": "Dark Bolt",
+    "EffectType": "Damage",
+    "TargetType": "SingleEnemy",
+    "Power": 1.5
+  },
+  {
+    "Id": "skill_dread_wave",
+    "Name": "Dread Wave",
+    "EffectType": "Damage",
+    "TargetType": "AllEnemies",
+    "Power": 0.8
+  }
+]

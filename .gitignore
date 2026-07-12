@@ -1,0 +1,54 @@
+# Unity generated
+client/Library/
+client/Temp/
+client/Obj/
+client/Build/
+client/Builds/
+client/Logs/
+client/UserSettings/
+client/MemoryCaptures/
+client/[Rr]ecordings/
+client/.vs/
+client/.vsconfig
+client/*.pidb.meta
+client/*.pdb.meta
+client/*.mdb.meta
+client/sysinfo.txt
+client/*.apk
+client/*.aab
+client/*.unitypackage
+client/*.app
+
+# Unity crashlytics
+client/crashlytics-build.properties
+
+# Visual Studio / Rider / VS Code cache
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.idea/
+.vscode/
+
+# .NET / dotnet test project
+tests/**/bin/
+tests/**/obj/
+server/**/bin/
+server/**/obj/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code local tool config
+.claude/

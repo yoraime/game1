@@ -1,0 +1,111 @@
+[
+  {
+    "Id": "stage_01",
+    "Name": "Forest Edge",
+    "StageNumber": 1,
+    "EnemyIds": ["enemy_slime"],
+    "RewardGold": 50,
+    "RewardExp": 30
+  },
+  {
+    "Id": "stage_02",
+    "Name": "Slime Hollow",
+    "StageNumber": 2,
+    "UnlockRequiresStageId": "stage_01",
+    "EnemyIds": ["enemy_slime", "enemy_slime"],
+    "RewardGold": 60,
+    "RewardExp": 35
+  },
+  {
+    "Id": "stage_03",
+    "Name": "Goblin Camp",
+    "StageNumber": 3,
+    "UnlockRequiresStageId": "stage_02",
+    "EnemyIds": ["enemy_goblin"],
+    "RewardGold": 70,
+    "RewardExp": 40
+  },
+  {
+    "Id": "stage_04",
+    "Name": "Ambush Trail",
+    "StageNumber": 4,
+    "UnlockRequiresStageId": "stage_03",
+    "EnemyIds": ["enemy_goblin", "enemy_slime"],
+    "RewardGold": 80,
+    "RewardExp": 45
+  },
+  {
+    "Id": "stage_05",
+    "Name": "Archer's Ridge",
+    "StageNumber": 5,
+    "UnlockRequiresStageId": "stage_04",
+    "EnemyIds": ["enemy_goblin_archer", "enemy_goblin"],
+    "RewardGold": 90,
+    "RewardExp": 50
+  },
+  {
+    "Id": "stage_06",
+    "Name": "Brute's Crossing",
+    "StageNumber": 6,
+    "UnlockRequiresStageId": "stage_05",
+    "EnemyIds": ["enemy_orc"],
+    "RewardGold": 110,
+    "RewardExp": 60
+  },
+  {
+    "Id": "stage_07",
+    "Name": "Warband Outpost",
+    "StageNumber": 7,
+    "UnlockRequiresStageId": "stage_06",
+    "EnemyIds": ["enemy_orc", "enemy_goblin"],
+    "RewardGold": 120,
+    "RewardExp": 65
+  },
+  {
+    "Id": "stage_08",
+    "Name": "Shadowed Grove",
+    "StageNumber": 8,
+    "UnlockRequiresStageId": "stage_07",
+    "EnemyIds": ["enemy_dark_mage", "enemy_goblin_archer"],
+    "RewardGold": 140,
+    "RewardExp": 75
+  },
+  {
+    "Id": "stage_09",
+    "Name": "Cursed Hollow",
+    "StageNumber": 9,
+    "UnlockRequiresStageId": "stage_08",
+    "EnemyIds": ["enemy_orc", "enemy_dark_mage"],
+    "RewardGold": 160,
+    "RewardExp": 85
+  },
+  {
+    "Id": "stage_10",
+    "Name": "Mage Circle",
+    "StageNumber": 10,
+    "UnlockRequiresStageId": "stage_09",
+    "EnemyIds": ["enemy_dark_mage", "enemy_dark_mage", "enemy_goblin"],
+    "RewardGold": 180,
+    "RewardExp": 95
+  },
+  {
+    "Id": "stage_11",
+    "Name": "Dreadlord's Approach",
+    "StageNumber": 11,
+    "UnlockRequiresStageId": "stage_10",
+    "EnemyIds": ["enemy_orc", "enemy_orc", "enemy_dark_mage"],
+    "RewardGold": 210,
+    "RewardExp": 110
+  },
+  {
+    "Id": "stage_12",
+    "Name": "Dreadlord's Throne",
+    "StageNumber": 12,
+    "UnlockRequiresStageId": "stage_11",
+    "EnemyIds": ["enemy_boss_dreadlord"],
+    "RewardGold": 300,
+    "RewardExp": 150,
+    "TwoStarSurvivingHpPercent": 30,
+    "ThreeStarSurvivingHpPercent": 65
+  }
+]
