@@ -26,7 +26,7 @@ namespace Game.UI
         private GameContext _context;
         private SaveService _saveService;
         private List<SummonPoolEntry> _pool;
-        private readonly Random _rng = new Random();
+        private readonly System.Random _rng = new System.Random();
 
         public void Initialize(GameContext context)
         {
